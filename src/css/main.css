@@ -1,1 +1,73 @@
 /* Your CSS here. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body */
+  body {
+    font-family: 'Tahoma', sans-serif;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    color: #333;
+    line-height: 1.6;
+    padding: 1.5rem;
+    overflow: hidden;
+  }
+ 
+  
+  /* Headings */
+  h1, h2 {
+    font-family: 'Fredoka One', cursive;
+    color: #ff5f7e;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+  
+  h1 {
+    font-size: 3rem;
+    text-shadow: 3px 3px #ffd166;
+    text-align: center;
+  }
+  
+  /* Sections */
+  section {
+    margin: 2rem;
+    max-width: 1000px;
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  }
+
+  img {
+    float: right;
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    margin-top: -250px;
+  }
+
+
+  /* Links */
+  a {
+    color: #06d6a0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  a:hover {
+    color: #118ab2;
+    transform: scale(1.05);
+  }
+  
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
